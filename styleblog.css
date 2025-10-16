@@ -1,0 +1,102 @@
+    *{
+            margin: 0;
+            padding: 0;
+        }
+        .fundo{
+            background-color: cadetblue;
+            padding: 20px;
+            margin: 20px;
+             font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+        }
+        .fundo2{
+            background-color: cadetblue;
+            padding: 10px;
+            margin: 20px;
+            
+ font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+            
+        }
+        .fundo3{
+            background-color: cadetblue;
+            padding: 20px;
+            margin: 20px;
+            
+            justify-content: center;
+             font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+        }
+        div{
+            display: flex;
+            padding: 20px 20px;
+            margin: 100px;
+             font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+        }
+        h1{
+            text-align: center;
+            justify-content: space-between;
+            height: -10px;
+            background-color: cadetblue;
+             font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+        }
+        h2{
+            text-align: center;
+            justify-content: space-between;
+            height: 50px;
+            font-style: italic;
+             font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+        }
+        h3{
+            text-align: center;
+            height: 0.5px;
+            font-size: xx-large;
+             font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+        }
+        .golden{
+            margin: 20px;
+            padding: 30px;
+            width:  400px;
+
+        }
+        .labrador{
+            margin: 20px;
+            padding: 30px;
+            width:  490px;
+        }
+        .beagle{
+            margin: 20px;
+            padding: 30px;
+            width:  400px;
+        }
+        .boxer{
+            margin: 20px;
+            padding: 30px;
+            width:  700px;
+        }
+        .bull{
+            margin: 20px;
+            padding: 30px;
+            width:  490px;
+            
+ 
+
+        }

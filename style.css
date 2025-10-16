@@ -1,0 +1,28 @@
+ *{
+            margin: 0;
+            padding: 0;
+        }
+        .fundo{
+            background-color: aqua;
+            padding: 20px;
+            margin: 20px 10px;
+            width: 100px;
+            height: 100px;
+        }
+        .fundo2{
+            background-color: yellow;
+            padding: 20px;
+            margin: 20px;
+            width: 100px;
+            height: 100px;
+        }
+        .fundo3{
+            background-color: blueviolet;
+            padding: 20px;
+            margin: 20px;
+            width: 100px;
+            height: 100px;
+        }
+        div{
+            display: flex;
+        }
